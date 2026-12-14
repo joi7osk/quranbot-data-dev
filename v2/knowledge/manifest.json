@@ -1,0 +1,138 @@
+{
+  "schema": 2,
+  "generatedAt": "2026-11-26T22:56:08.891Z",
+  "datasets": [
+    {
+      "key": "ghareeb",
+      "file": "quran-studies/rare-words.json",
+      "sha256": "456bbd600a45f8ffbaccbc72a74cbdcd5a3ed96409cc43f73dd69aeeea567501",
+      "entries": 81
+    },
+    {
+      "key": "hajj",
+      "file": "worship/pilgrimage.json",
+      "sha256": "8eb629f82a0daf673648aa11504e5cf98a3a238d09f1fa20e4cb238192eccb56",
+      "entries": 3
+    },
+    {
+      "key": "sawm",
+      "file": "worship/fasting.json",
+      "sha256": "1bffe71c9418e993b050973eef5c675e29356c3b7fc55167d5607fbab8844159",
+      "entries": 3
+    },
+    {
+      "key": "salah",
+      "file": "worship/prayer.json",
+      "sha256": "b8762066671f179c982ce165914484c547a47085e22e7108f248f9f858a24a9a",
+      "entries": 3
+    },
+    {
+      "key": "sujud",
+      "file": "quran-studies/prostration-places.json",
+      "sha256": "1df1e61b3158c63fd98c8bd3949ee42140b41d0cdbf64c3f7334449083bd283a",
+      "entries": 15
+    },
+    {
+      "key": "topics",
+      "file": "quran-studies/topic-index.json",
+      "sha256": "0a42fc3ad853b35e1934d64e605453e338ff750951cd8f4a8bdaaf9accc3d4d9",
+      "entries": 18
+    },
+    {
+      "key": "amthal",
+      "file": "quran-studies/parables.json",
+      "sha256": "ac9a9a0c6157d51c0d8d25c38b83cfd8674823fec6927932623535bff541f429",
+      "entries": 3
+    },
+    {
+      "key": "hayawanat",
+      "file": "creation/animals.json",
+      "sha256": "102842269ebd4fcf5c19b30abbd28e045636e269e81f7512b85518b313b3d438",
+      "entries": 3
+    },
+    {
+      "key": "nisaa",
+      "file": "people/women.json",
+      "sha256": "00f8c47adad4f15bfc1f35983b0c418deda41cb4e310b67fe63531506e626992",
+      "entries": 3
+    },
+    {
+      "key": "nabatat",
+      "file": "creation/plants.json",
+      "sha256": "096619847f81a46306ed45294c7911263729de168e58fdbafcf875eb6c3881c2",
+      "entries": 3
+    },
+    {
+      "key": "malaikah",
+      "file": "creed/angels.json",
+      "sha256": "97743ecd1c987f363bb3a5c115866bbacae01fae2a25993cf657c5e3c11ca049",
+      "entries": 3
+    },
+    {
+      "key": "akhirah",
+      "file": "creed/hereafter.json",
+      "sha256": "a5a538190a9b3f40163f62065c0b5d3c925fba2d540bf66a47f7683061726e4d",
+      "entries": 3
+    },
+    {
+      "key": "places",
+      "file": "people/places.json",
+      "sha256": "e99cefd54260966ac3284b63b1ee8ca765c07aaa400ec71b514fdb70f89ae063",
+      "entries": 4
+    },
+    {
+      "key": "prophets",
+      "file": "creed/prophets.json",
+      "sha256": "a3defa113ce40b5cbd2fd9b5d678570d6a4731b933845e9710d043dacbd2b77d",
+      "entries": 25
+    },
+    {
+      "key": "duas",
+      "file": "worship/supplications.json",
+      "sha256": "41610d58745aeb375b5c89a46cda7c5d61ab4366d916e66872de0bd7a2ec66f2",
+      "entries": 6
+    },
+    {
+      "key": "ruqya",
+      "file": "worship/ruqya.json",
+      "sha256": "001811e31243ff1767efdf5d4b5dade836901e7552d9b80505d4564093fa8714",
+      "entries": 10
+    },
+    {
+      "key": "tajweed",
+      "file": "quran-studies/tajweed.json",
+      "sha256": "c233f753d3bc6092d7af86d8ea2c1a4d81eb700c5b541674fadb6e7ec7338577",
+      "entries": 10
+    },
+    {
+      "key": "names_of_allah",
+      "file": "creed/names-of-allah.json",
+      "sha256": "0854c274c9e1c1444fffe07daffd26a08d56892dc27ae2b385386483efcaa254",
+      "entries": 99
+    },
+    {
+      "key": "surah_stats",
+      "file": "quran-studies/surah-statistics.json",
+      "sha256": "e46ce3cd9304a4f3499f3847370c34405e36077a25c92ec2706270afb3748baa",
+      "entries": 114
+    },
+    {
+      "key": "aqwam",
+      "file": "creed/nations.json",
+      "sha256": "13d6ebeb14a38d2c1e97f31382af26c5b19b925fdcb07722300c63c2964508c6",
+      "entries": 3
+    },
+    {
+      "key": "kawn",
+      "file": "creation/cosmic-signs.json",
+      "sha256": "0906978d4bef8de94f96d7f31290837ac0d079137649ec5a8eeaafe59407262d",
+      "entries": 3
+    },
+    {
+      "key": "adad",
+      "file": "quran-studies/numbers.json",
+      "sha256": "6157d340ee0b73956bc85e4198cf26a350b0cace9da5b66eb71faaaf97b33493",
+      "entries": 3
+    }
+  ]
+}
