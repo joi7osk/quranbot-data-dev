@@ -1,1 +1,421 @@
-[{"count":7,"entries":[{"index":1,"nameAr":"بكة","nameEn":"Bakkah","noteAr":"أول بيت وضع للناس للذي ببكة مبارباً وهدى للعالمين","noteEn":"The first house established for mankind, blessed and a guidance for the worlds.","refs":[{"ayah":96,"surah":3,"surahArabicName":"آل عمران"}]},{"index":2,"nameAr":"مكة","nameEn":"Makkah","noteAr":"ذكرها الله في سياق كف أيدي المشركين عن المسلمين ببطن مكة","noteEn":"Named in the valley of Makkah when Allah restrained the hands of the aggressors.","refs":[{"ayah":24,"surah":48,"surahArabicName":"الفتح"}]},{"index":3,"nameAr":"المسجد الحرام","nameEn":"The Sacred Mosque","noteAr":"قبلة المسلمين في صلاتهم ومقصد الحج، وله حكم التوحيد على من أراده","noteEn":"The prayer direction of the Muslims and the destination of pilgrimage.","refs":[{"ayah":149,"surah":2,"surahArabicName":"البقرة"},{"ayah":1,"surah":17,"surahArabicName":"الإسراء"},{"ayah":25,"surah":22,"surahArabicName":"الحج"}]},{"index":4,"nameAr":"الكعبة","nameEn":"The Kaaba","noteAr":"جعلها الله البيت الحرام قياماً للناس وشهر الحرام والهدي والقلائد","noteEn":"Allah made the Sacred House a standing place for mankind, together with the sacred month, the offering and the garlands.","refs":[{"ayah":95,"surah":5,"surahArabicName":"المائدة"},{"ayah":97,"surah":5,"surahArabicName":"المائدة"}]},{"index":5,"nameAr":"مقام إبراهيم","nameEn":"The Station of Ibrahim","noteAr":"أمر الله أن يتخذ من مقام إبراهيم مصلى في بيت العتيق","noteEn":"Allah commands that the Station of Ibrahim be taken as a place of prayer.","refs":[{"ayah":125,"surah":2,"surahArabicName":"البقرة"}]},{"index":6,"nameAr":"الصفا والمروة","nameEn":"As-Safa and Al-Marwah","noteAr":"شعائر الله فمن طاف بالبيت أو اعتمر فلا جناح عليه أن يطوف بهما","noteEn":"Among the symbols of Allah; no blame on anyone who walks between them.","refs":[{"ayah":158,"surah":2,"surahArabicName":"البقرة"}]},{"index":7,"nameAr":"عرفات والمشعر الحرام","nameEn":"Arafat and the Sacred Monument","noteAr":"مواقف الحج المأمور بها: الإفاضة من عرفات وذكر الله عند المشعر الحرام","noteEn":"The pilgrimage stations: the flowing out from Arafat and the remembrance at the Sacred Monument.","refs":[{"ayah":198,"surah":2,"surahArabicName":"البقرة"}]}],"id":"haram"},{"count":3,"entries":[{"index":1,"nameAr":"المسجد الأقصى","nameEn":"The Farthest Mosque","noteAr":"الذي بارك الله حوله في رحلة الإسراء ليري عبده من آياته","noteEn":"Whose surroundings Allah blessed, on the night journey to show His servant signs.","refs":[{"ayah":1,"surah":17,"surahArabicName":"الإسراء"}]},{"index":2,"nameAr":"الأرض المقدسة","nameEn":"The Holy Land","noteAr":"التي كتب الله لبني إسرائيل وأمرهم بدخولها والتمسك بها","noteEn":"Which Allah wrote for the Children of Israel and commanded them to enter.","refs":[{"ayah":21,"surah":5,"surahArabicName":"المائدة"}]},{"index":3,"nameAr":"طور سينين والطور","nameEn":"Mount Tur Sinin and At-Tur","noteAr":"الجبل الذي كلم الله عنده موسى وأقسم به في مواضع من الكتاب","noteEn":"The mount where Allah spoke to Musa and which He swears by in several places.","refs":[{"ayah":20,"surah":23,"surahArabicName":"المؤمنون"},{"ayah":2,"surah":95,"surahArabicName":"التين"},{"ayah":1,"surah":52,"surahArabicName":"الطور"}]}],"id":"aqsa"},{"count":8,"entries":[{"index":1,"nameAr":"مصر","nameEn":"Egypt","noteAr":"دار إقامة بني إسرائيل ودعوة موسى وهارون إلى قومهما بها، ومُلك فرعون الذي دعا إليه قومه","noteEn":"The land of the Children of Israel and the realm of Pharaoh who called his people to his kingdom.","refs":[{"ayah":87,"surah":10,"surahArabicName":"يونس"},{"ayah":51,"surah":43,"surahArabicName":"الزخرف"}]},{"index":2,"nameAr":"بابل","nameEn":"Babylon","noteAr":"ما أنزل على الملكين هاروت وماروت بها من السحر وما كفر به في عهد سليمان","noteEn":"Where the two angels Harut and Marut were sent with sorcery, which was disbelieved in the time of Sulayman.","refs":[{"ayah":102,"surah":2,"surahArabicName":"البقرة"}]},{"index":3,"nameAr":"إرم ذات العماد","nameEn":"Iram of the Pillars","noteAr":"التي لم يخلق مثلها في البلاد من قوم عاد","noteEn":"The like of which was not created in the lands, of the people of Ad.","refs":[{"ayah":7,"surah":89,"surahArabicName":"الفجر"}]},{"index":4,"nameAr":"سبأ","nameEn":"Saba","noteAr":"كان لهم في مسكنهم آية بجنتين عن يمين وشمال، وسورة كاملة تحمل اسمهم","noteEn":"A sign in their dwelling: two gardens on the right and the left; a full surah carries their name.","refs":[{"ayah":15,"surah":34,"surahArabicName":"سبأ"},{"ayah":22,"surah":27,"surahArabicName":"النمل"}]},{"index":5,"nameAr":"الحِجر","nameEn":"Al-Hijr","noteAr":"مساكن ثمود الذين كذبوا الرسل ونُهي النبي أن يقيم بها معتذراً","noteEn":"The dwellings of Thamud, which the Prophet was told not to stay at.","refs":[{"ayah":80,"surah":15,"surahArabicName":"الحجر"}]},{"index":6,"nameAr":"الأحقاف","nameEn":"Al-Ahqaf","noteAr":"مسكن قوم عاد في الجنوب حيث أنذرهم هود أخوهم","noteEn":"The dwelling of the people of Ad where their brother Hud warned them.","refs":[{"ayah":21,"surah":46,"surahArabicName":"الأحقاف"}]},{"index":7,"nameAr":"بدر","nameEn":"Badr","noteAr":"نصر الله المسلمين بها على قريش وهم أحزاب قليل","noteEn":"Where Allah granted the believers victory over the confederates while they were few.","refs":[{"ayah":123,"surah":3,"surahArabicName":"آل عمران"}]},{"index":8,"nameAr":"حنين","nameEn":"Hunayn","noteAr":"يوم أعجبت المسلمين كثرتهم ثم أنزل الله سكينته على رسوله وعلى المؤمنين","noteEn":"The day their numbers pleased them, then Allah sent down tranquillity on His Messenger and the believers.","refs":[{"ayah":25,"surah":9,"surahArabicName":"التوبة"}]}],"id":"narrative"},{"count":7,"entries":[{"index":1,"nameAr":"الفردوس","nameEn":"Al-Firdaws","noteAr":"أعلى الجنة التي ورثها المؤمنون وهم فيها خالدون","noteEn":"The highest garden, inherited by the believers, abiding therein.","refs":[{"ayah":107,"surah":18,"surahArabicName":"الكهف"},{"ayah":11,"surah":23,"surahArabicName":"المؤمنون"}]},{"index":2,"nameAr":"جنات عدن","nameEn":"The Gardens of Eden","noteAr":"وعد الله المؤمنين والمؤمنات بالإقامة فيها أبداً","noteEn":"Allah promises the believing men and women everlasting abode therein.","refs":[{"ayah":72,"surah":9,"surahArabicName":"التوبة"},{"ayah":23,"surah":13,"surahArabicName":"الرعد"}]},{"index":3,"nameAr":"سلسبيل","nameEn":"Salsabil","noteAr":"عين في الجنة يُسقى بها المقربون شراباً ممزوجاً بكافور وزنجبيل","noteEn":"A spring of the garden from which the near-stationed drink a cup mixed with camphor and ginger.","refs":[{"ayah":18,"surah":76,"surahArabicName":"الإنسان"}]},{"index":4,"nameAr":"الكوثر","nameEn":"Al-Kawthar","noteAr":"ما أعطاه الله نبيه من الخير الكثير وسورة تحمل اسمه","noteEn":"The abundance given to the Prophet; a full surah carries its name.","refs":[{"ayah":1,"surah":108,"surahArabicName":"الكوثر"}]},{"index":5,"nameAr":"سقر","nameEn":"Saqar","noteAr":"ما أدراك ما سقر لا تبقي ولا تذر لواحة للبشر","noteEn":"What will make you know Saqar: it leaves nothing, spares nothing, scorching the skin.","refs":[{"ayah":27,"surah":74,"surahArabicName":"المدثر"}]},{"index":6,"nameAr":"سجين","nameEn":"Sijjin","noteAr":"كتاب الفجار المرقوم الذي يقال يوم القيامة ويل للمكذبين","noteEn":"The inscribed record of the defiant, about which it is said: woe that day to the deniers.","refs":[{"ayah":7,"surah":83,"surahArabicName":"المطففين"}]},{"index":7,"nameAr":"عليون","nameEn":"Illiyyin","noteAr":"كتاب الأبرار المرقوم يشهده المقربون في عليين","noteEn":"The inscribed record of the righteous, witnessed by those brought near.","refs":[{"ayah":18,"surah":83,"surahArabicName":"المطففين"}]}],"id":"hereafter"}]
+[
+  {
+    "count": 7,
+    "entries": [
+      {
+        "index": 1,
+        "nameAr": "بكة",
+        "nameEn": "Bakkah",
+        "noteAr": "أول بيت وضع للناس للذي ببكة مبارباً وهدى للعالمين",
+        "noteEn": "The first house established for mankind, blessed and a guidance for the worlds.",
+        "refs": [
+          {
+            "ayah": 96,
+            "surah": 3,
+            "surahArabicName": "آل عمران"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "nameAr": "مكة",
+        "nameEn": "Makkah",
+        "noteAr": "ذكرها الله في سياق كف أيدي المشركين عن المسلمين ببطن مكة",
+        "noteEn": "Named in the valley of Makkah when Allah restrained the hands of the aggressors.",
+        "refs": [
+          {
+            "ayah": 24,
+            "surah": 48,
+            "surahArabicName": "الفتح"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "nameAr": "المسجد الحرام",
+        "nameEn": "The Sacred Mosque",
+        "noteAr": "قبلة المسلمين في صلاتهم ومقصد الحج، وله حكم التوحيد على من أراده",
+        "noteEn": "The prayer direction of the Muslims and the destination of pilgrimage.",
+        "refs": [
+          {
+            "ayah": 149,
+            "surah": 2,
+            "surahArabicName": "البقرة"
+          },
+          {
+            "ayah": 1,
+            "surah": 17,
+            "surahArabicName": "الإسراء"
+          },
+          {
+            "ayah": 25,
+            "surah": 22,
+            "surahArabicName": "الحج"
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "nameAr": "الكعبة",
+        "nameEn": "The Kaaba",
+        "noteAr": "جعلها الله البيت الحرام قياماً للناس وشهر الحرام والهدي والقلائد",
+        "noteEn": "Allah made the Sacred House a standing place for mankind, together with the sacred month, the offering and the garlands.",
+        "refs": [
+          {
+            "ayah": 95,
+            "surah": 5,
+            "surahArabicName": "المائدة"
+          },
+          {
+            "ayah": 97,
+            "surah": 5,
+            "surahArabicName": "المائدة"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "nameAr": "مقام إبراهيم",
+        "nameEn": "The Station of Ibrahim",
+        "noteAr": "أمر الله أن يتخذ من مقام إبراهيم مصلى في بيت العتيق",
+        "noteEn": "Allah commands that the Station of Ibrahim be taken as a place of prayer.",
+        "refs": [
+          {
+            "ayah": 125,
+            "surah": 2,
+            "surahArabicName": "البقرة"
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "nameAr": "الصفا والمروة",
+        "nameEn": "As-Safa and Al-Marwah",
+        "noteAr": "شعائر الله فمن طاف بالبيت أو اعتمر فلا جناح عليه أن يطوف بهما",
+        "noteEn": "Among the symbols of Allah; no blame on anyone who walks between them.",
+        "refs": [
+          {
+            "ayah": 158,
+            "surah": 2,
+            "surahArabicName": "البقرة"
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "nameAr": "عرفات والمشعر الحرام",
+        "nameEn": "Arafat and the Sacred Monument",
+        "noteAr": "مواقف الحج المأمور بها: الإفاضة من عرفات وذكر الله عند المشعر الحرام",
+        "noteEn": "The pilgrimage stations: the flowing out from Arafat and the remembrance at the Sacred Monument.",
+        "refs": [
+          {
+            "ayah": 198,
+            "surah": 2,
+            "surahArabicName": "البقرة"
+          }
+        ]
+      }
+    ],
+    "id": "haram"
+  },
+  {
+    "count": 3,
+    "entries": [
+      {
+        "index": 1,
+        "nameAr": "المسجد الأقصى",
+        "nameEn": "The Farthest Mosque",
+        "noteAr": "الذي بارك الله حوله في رحلة الإسراء ليري عبده من آياته",
+        "noteEn": "Whose surroundings Allah blessed, on the night journey to show His servant signs.",
+        "refs": [
+          {
+            "ayah": 1,
+            "surah": 17,
+            "surahArabicName": "الإسراء"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "nameAr": "الأرض المقدسة",
+        "nameEn": "The Holy Land",
+        "noteAr": "التي كتب الله لبني إسرائيل وأمرهم بدخولها والتمسك بها",
+        "noteEn": "Which Allah wrote for the Children of Israel and commanded them to enter.",
+        "refs": [
+          {
+            "ayah": 21,
+            "surah": 5,
+            "surahArabicName": "المائدة"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "nameAr": "طور سينين والطور",
+        "nameEn": "Mount Tur Sinin and At-Tur",
+        "noteAr": "الجبل الذي كلم الله عنده موسى وأقسم به في مواضع من الكتاب",
+        "noteEn": "The mount where Allah spoke to Musa and which He swears by in several places.",
+        "refs": [
+          {
+            "ayah": 20,
+            "surah": 23,
+            "surahArabicName": "المؤمنون"
+          },
+          {
+            "ayah": 2,
+            "surah": 95,
+            "surahArabicName": "التين"
+          },
+          {
+            "ayah": 1,
+            "surah": 52,
+            "surahArabicName": "الطور"
+          }
+        ]
+      }
+    ],
+    "id": "aqsa"
+  },
+  {
+    "count": 8,
+    "entries": [
+      {
+        "index": 1,
+        "nameAr": "مصر",
+        "nameEn": "Egypt",
+        "noteAr": "دار إقامة بني إسرائيل ودعوة موسى وهارون إلى قومهما بها، ومُلك فرعون الذي دعا إليه قومه",
+        "noteEn": "The land of the Children of Israel and the realm of Pharaoh who called his people to his kingdom.",
+        "refs": [
+          {
+            "ayah": 87,
+            "surah": 10,
+            "surahArabicName": "يونس"
+          },
+          {
+            "ayah": 51,
+            "surah": 43,
+            "surahArabicName": "الزخرف"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "nameAr": "بابل",
+        "nameEn": "Babylon",
+        "noteAr": "ما أنزل على الملكين هاروت وماروت بها من السحر وما كفر به في عهد سليمان",
+        "noteEn": "Where the two angels Harut and Marut were sent with sorcery, which was disbelieved in the time of Sulayman.",
+        "refs": [
+          {
+            "ayah": 102,
+            "surah": 2,
+            "surahArabicName": "البقرة"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "nameAr": "إرم ذات العماد",
+        "nameEn": "Iram of the Pillars",
+        "noteAr": "التي لم يخلق مثلها في البلاد من قوم عاد",
+        "noteEn": "The like of which was not created in the lands, of the people of Ad.",
+        "refs": [
+          {
+            "ayah": 7,
+            "surah": 89,
+            "surahArabicName": "الفجر"
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "nameAr": "سبأ",
+        "nameEn": "Saba",
+        "noteAr": "كان لهم في مسكنهم آية بجنتين عن يمين وشمال، وسورة كاملة تحمل اسمهم",
+        "noteEn": "A sign in their dwelling: two gardens on the right and the left; a full surah carries their name.",
+        "refs": [
+          {
+            "ayah": 15,
+            "surah": 34,
+            "surahArabicName": "سبأ"
+          },
+          {
+            "ayah": 22,
+            "surah": 27,
+            "surahArabicName": "النمل"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "nameAr": "الحِجر",
+        "nameEn": "Al-Hijr",
+        "noteAr": "مساكن ثمود الذين كذبوا الرسل ونُهي النبي أن يقيم بها معتذراً",
+        "noteEn": "The dwellings of Thamud, which the Prophet was told not to stay at.",
+        "refs": [
+          {
+            "ayah": 80,
+            "surah": 15,
+            "surahArabicName": "الحجر"
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "nameAr": "الأحقاف",
+        "nameEn": "Al-Ahqaf",
+        "noteAr": "مسكن قوم عاد في الجنوب حيث أنذرهم هود أخوهم",
+        "noteEn": "The dwelling of the people of Ad where their brother Hud warned them.",
+        "refs": [
+          {
+            "ayah": 21,
+            "surah": 46,
+            "surahArabicName": "الأحقاف"
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "nameAr": "بدر",
+        "nameEn": "Badr",
+        "noteAr": "نصر الله المسلمين بها على قريش وهم أحزاب قليل",
+        "noteEn": "Where Allah granted the believers victory over the confederates while they were few.",
+        "refs": [
+          {
+            "ayah": 123,
+            "surah": 3,
+            "surahArabicName": "آل عمران"
+          }
+        ]
+      },
+      {
+        "index": 8,
+        "nameAr": "حنين",
+        "nameEn": "Hunayn",
+        "noteAr": "يوم أعجبت المسلمين كثرتهم ثم أنزل الله سكينته على رسوله وعلى المؤمنين",
+        "noteEn": "The day their numbers pleased them, then Allah sent down tranquillity on His Messenger and the believers.",
+        "refs": [
+          {
+            "ayah": 25,
+            "surah": 9,
+            "surahArabicName": "التوبة"
+          }
+        ]
+      }
+    ],
+    "id": "narrative"
+  },
+  {
+    "count": 7,
+    "entries": [
+      {
+        "index": 1,
+        "nameAr": "الفردوس",
+        "nameEn": "Al-Firdaws",
+        "noteAr": "أعلى الجنة التي ورثها المؤمنون وهم فيها خالدون",
+        "noteEn": "The highest garden, inherited by the believers, abiding therein.",
+        "refs": [
+          {
+            "ayah": 107,
+            "surah": 18,
+            "surahArabicName": "الكهف"
+          },
+          {
+            "ayah": 11,
+            "surah": 23,
+            "surahArabicName": "المؤمنون"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "nameAr": "جنات عدن",
+        "nameEn": "The Gardens of Eden",
+        "noteAr": "وعد الله المؤمنين والمؤمنات بالإقامة فيها أبداً",
+        "noteEn": "Allah promises the believing men and women everlasting abode therein.",
+        "refs": [
+          {
+            "ayah": 72,
+            "surah": 9,
+            "surahArabicName": "التوبة"
+          },
+          {
+            "ayah": 23,
+            "surah": 13,
+            "surahArabicName": "الرعد"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "nameAr": "سلسبيل",
+        "nameEn": "Salsabil",
+        "noteAr": "عين في الجنة يُسقى بها المقربون شراباً ممزوجاً بكافور وزنجبيل",
+        "noteEn": "A spring of the garden from which the near-stationed drink a cup mixed with camphor and ginger.",
+        "refs": [
+          {
+            "ayah": 18,
+            "surah": 76,
+            "surahArabicName": "الإنسان"
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "nameAr": "الكوثر",
+        "nameEn": "Al-Kawthar",
+        "noteAr": "ما أعطاه الله نبيه من الخير الكثير وسورة تحمل اسمه",
+        "noteEn": "The abundance given to the Prophet; a full surah carries its name.",
+        "refs": [
+          {
+            "ayah": 1,
+            "surah": 108,
+            "surahArabicName": "الكوثر"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "nameAr": "سقر",
+        "nameEn": "Saqar",
+        "noteAr": "ما أدراك ما سقر لا تبقي ولا تذر لواحة للبشر",
+        "noteEn": "What will make you know Saqar: it leaves nothing, spares nothing, scorching the skin.",
+        "refs": [
+          {
+            "ayah": 27,
+            "surah": 74,
+            "surahArabicName": "المدثر"
+          }
+        ]
+      },
+      {
+        "index": 6,
+        "nameAr": "سجين",
+        "nameEn": "Sijjin",
+        "noteAr": "كتاب الفجار المرقوم الذي يقال يوم القيامة ويل للمكذبين",
+        "noteEn": "The inscribed record of the defiant, about which it is said: woe that day to the deniers.",
+        "refs": [
+          {
+            "ayah": 7,
+            "surah": 83,
+            "surahArabicName": "المطففين"
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "nameAr": "عليون",
+        "nameEn": "Illiyyin",
+        "noteAr": "كتاب الأبرار المرقوم يشهده المقربون في عليين",
+        "noteEn": "The inscribed record of the righteous, witnessed by those brought near.",
+        "refs": [
+          {
+            "ayah": 18,
+            "surah": 83,
+            "surahArabicName": "المطففين"
+          }
+        ]
+      }
+    ],
+    "id": "hereafter"
+  }
+]

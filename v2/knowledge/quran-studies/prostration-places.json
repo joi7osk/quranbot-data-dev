@@ -1,1 +1,137 @@
-[{"ayah":206,"contextAr":"تذكر الآية أن الذين عند ربهم لا يستكبرون عن عبادته بل يسبحونه وله يسجدون","contextEn":"The verse states that those who are near their Lord are never too proud to worship Him: they glorify Him and prostrate to Him.","index":1,"schoolCount":"agreed","surah":7,"surahArabicName":"الأعراف"},{"ayah":15,"contextAr":"تذكر الآية أن لله يسجد من في السماوات والأرض طوعاً وكرهاً وتسجد ظلالهم بالغدو والآصال","contextEn":"The verse states that all who are in the heavens and the earth prostrate to Allah, willingly or unwillingly, as do their shadows morning and evening.","index":2,"schoolCount":"agreed","surah":13,"surahArabicName":"الرعد"},{"ayah":50,"contextAr":"تذكر الآية أن المخلوقات تخاف ربها الذي فوقها وتفعل ما تؤمر، ومن ذلك السجود له","contextEn":"The verse states that the creatures fear their Lord above them and carry out what they are commanded, prostration to Him among it.","index":3,"schoolCount":"agreed","surah":16,"surahArabicName":"النحل"},{"ayah":109,"contextAr":"تصف الآية المؤمنين حين يتلى عليهم القرآن فيخرون للأذقان يبكون ويزيدهم ذلك خنوعاً","contextEn":"The verse describes the believers who, when the Quran is recited to them, fall upon their faces weeping, and it increases them in humility.","index":4,"schoolCount":"agreed","surah":17,"surahArabicName":"الإسراء"},{"ayah":58,"contextAr":"تذكر الآية أن عباد الله الصالحين إذا تتلى عليهم آيات الرحمن خروا سجداً وبكياً","contextEn":"The verse states that the righteous servants of Allah, when the verses of the Most Merciful are recited to them, fall down prostrate and weeping.","index":5,"schoolCount":"agreed","surah":19,"surahArabicName":"مريم"},{"ayah":18,"contextAr":"تذكر الآية أن الله يسجد له من في السماوات ومن في الأرض والشمس والقمر والنجوم والجبال وكثير من الناس","contextEn":"The verse states that to Allah prostrates whoever is in the heavens and the earth, the sun, the moon, the stars, the mountains, and many of mankind.","index":6,"schoolCount":"agreed","surah":22,"surahArabicName":"الحج"},{"ayah":60,"contextAr":"تذكر الآية الأمر بالسجود للرحمن واستكبار المكذبين عن ذلك","contextEn":"The verse reports the command to prostrate to the Most Merciful and the arrogance of the deniers in refusing it.","index":7,"schoolCount":"agreed","surah":25,"surahArabicName":"الفرقان"},{"ayah":26,"contextAr":"تقرر الآية في قصة بلقيس أن الله لا إله إلا هو رب العرش العظيم","contextEn":"The verse, within the story of the Queen of Sheba, declares that Allah - there is no deity except Him, the Lord of the Mighty Throne.","index":8,"schoolCount":"agreed","surah":27,"surahArabicName":"النمل"},{"ayah":15,"contextAr":"تذكر الآية أن المؤمنين بآيات الله إذا ذكروا بها خروا سجداً وسبحوا بحمد ربهم","contextEn":"The verse states that those who believe in Allah's signs, when they are reminded by them, fall down prostrating and glorify their Lord with praise.","index":9,"schoolCount":"agreed","surah":32,"surahArabicName":"السجدة"},{"ayah":24,"contextAr":"تذكر الآية أن داود عليه السلام لما علم أنه فتن استغفر ربه وخر راكعاً وأناب","contextEn":"The verse states that David, upon him be peace, when he realized he had been tested, sought his Lord's forgiveness, fell down bowing, and turned to Him in repentance.","index":10,"schoolCount":"agreed","surah":38,"surahArabicName":"ص"},{"ayah":38,"contextAr":"تذكر الآية أن الذين عند ربك يسبحون له بالليل والنهار وهم لا يسأمون","contextEn":"The verse states that those who are near their Lord glorify Him by night and day, and they never grow weary.","index":11,"schoolCount":"agreed","surah":41,"surahArabicName":"فصلت"},{"ayah":62,"contextAr":"تأمر الآية بالسجود لله وعبادته","contextEn":"The verse commands prostration to Allah and the worship of Him.","index":12,"schoolCount":"agreed","surah":53,"surahArabicName":"النجم"},{"ayah":21,"contextAr":"تستنكر الآية ألا يسجد المكذبون إذا قرئ عليهم القرآن","contextEn":"The verse expresses wonder that when the Quran is recited to the deniers, they do not prostrate.","index":13,"schoolCount":"agreed","surah":84,"surahArabicName":"الانشقاق"},{"ayah":19,"contextAr":"تأمر الآية بإعراض الناهي عن الصلاة وبالسجود لله والاقتراب منه","contextEn":"The verse commands to disregard the one who forbids prayer, and to prostrate to Allah and draw near to Him.","index":14,"schoolCount":"agreed","surah":96,"surahArabicName":"العلق"},{"ayah":77,"contextAr":"تأمر الآية المؤمنين أن يركعوا ويسجدوا ويعبدوا ربهم","contextEn":"The verse commands the believers to bow and prostrate, and to worship their Lord.","index":15,"schoolCount":"hanbali","surah":22,"surahArabicName":"الحج"}]
+[
+  {
+    "ayah": 206,
+    "contextAr": "تذكر الآية أن الذين عند ربهم لا يستكبرون عن عبادته بل يسبحونه وله يسجدون",
+    "contextEn": "The verse states that those who are near their Lord are never too proud to worship Him: they glorify Him and prostrate to Him.",
+    "index": 1,
+    "schoolCount": "agreed",
+    "surah": 7,
+    "surahArabicName": "الأعراف"
+  },
+  {
+    "ayah": 15,
+    "contextAr": "تذكر الآية أن لله يسجد من في السماوات والأرض طوعاً وكرهاً وتسجد ظلالهم بالغدو والآصال",
+    "contextEn": "The verse states that all who are in the heavens and the earth prostrate to Allah, willingly or unwillingly, as do their shadows morning and evening.",
+    "index": 2,
+    "schoolCount": "agreed",
+    "surah": 13,
+    "surahArabicName": "الرعد"
+  },
+  {
+    "ayah": 50,
+    "contextAr": "تذكر الآية أن المخلوقات تخاف ربها الذي فوقها وتفعل ما تؤمر، ومن ذلك السجود له",
+    "contextEn": "The verse states that the creatures fear their Lord above them and carry out what they are commanded, prostration to Him among it.",
+    "index": 3,
+    "schoolCount": "agreed",
+    "surah": 16,
+    "surahArabicName": "النحل"
+  },
+  {
+    "ayah": 109,
+    "contextAr": "تصف الآية المؤمنين حين يتلى عليهم القرآن فيخرون للأذقان يبكون ويزيدهم ذلك خنوعاً",
+    "contextEn": "The verse describes the believers who, when the Quran is recited to them, fall upon their faces weeping, and it increases them in humility.",
+    "index": 4,
+    "schoolCount": "agreed",
+    "surah": 17,
+    "surahArabicName": "الإسراء"
+  },
+  {
+    "ayah": 58,
+    "contextAr": "تذكر الآية أن عباد الله الصالحين إذا تتلى عليهم آيات الرحمن خروا سجداً وبكياً",
+    "contextEn": "The verse states that the righteous servants of Allah, when the verses of the Most Merciful are recited to them, fall down prostrate and weeping.",
+    "index": 5,
+    "schoolCount": "agreed",
+    "surah": 19,
+    "surahArabicName": "مريم"
+  },
+  {
+    "ayah": 18,
+    "contextAr": "تذكر الآية أن الله يسجد له من في السماوات ومن في الأرض والشمس والقمر والنجوم والجبال وكثير من الناس",
+    "contextEn": "The verse states that to Allah prostrates whoever is in the heavens and the earth, the sun, the moon, the stars, the mountains, and many of mankind.",
+    "index": 6,
+    "schoolCount": "agreed",
+    "surah": 22,
+    "surahArabicName": "الحج"
+  },
+  {
+    "ayah": 60,
+    "contextAr": "تذكر الآية الأمر بالسجود للرحمن واستكبار المكذبين عن ذلك",
+    "contextEn": "The verse reports the command to prostrate to the Most Merciful and the arrogance of the deniers in refusing it.",
+    "index": 7,
+    "schoolCount": "agreed",
+    "surah": 25,
+    "surahArabicName": "الفرقان"
+  },
+  {
+    "ayah": 26,
+    "contextAr": "تقرر الآية في قصة بلقيس أن الله لا إله إلا هو رب العرش العظيم",
+    "contextEn": "The verse, within the story of the Queen of Sheba, declares that Allah - there is no deity except Him, the Lord of the Mighty Throne.",
+    "index": 8,
+    "schoolCount": "agreed",
+    "surah": 27,
+    "surahArabicName": "النمل"
+  },
+  {
+    "ayah": 15,
+    "contextAr": "تذكر الآية أن المؤمنين بآيات الله إذا ذكروا بها خروا سجداً وسبحوا بحمد ربهم",
+    "contextEn": "The verse states that those who believe in Allah's signs, when they are reminded by them, fall down prostrating and glorify their Lord with praise.",
+    "index": 9,
+    "schoolCount": "agreed",
+    "surah": 32,
+    "surahArabicName": "السجدة"
+  },
+  {
+    "ayah": 24,
+    "contextAr": "تذكر الآية أن داود عليه السلام لما علم أنه فتن استغفر ربه وخر راكعاً وأناب",
+    "contextEn": "The verse states that David, upon him be peace, when he realized he had been tested, sought his Lord's forgiveness, fell down bowing, and turned to Him in repentance.",
+    "index": 10,
+    "schoolCount": "agreed",
+    "surah": 38,
+    "surahArabicName": "ص"
+  },
+  {
+    "ayah": 38,
+    "contextAr": "تذكر الآية أن الذين عند ربك يسبحون له بالليل والنهار وهم لا يسأمون",
+    "contextEn": "The verse states that those who are near their Lord glorify Him by night and day, and they never grow weary.",
+    "index": 11,
+    "schoolCount": "agreed",
+    "surah": 41,
+    "surahArabicName": "فصلت"
+  },
+  {
+    "ayah": 62,
+    "contextAr": "تأمر الآية بالسجود لله وعبادته",
+    "contextEn": "The verse commands prostration to Allah and the worship of Him.",
+    "index": 12,
+    "schoolCount": "agreed",
+    "surah": 53,
+    "surahArabicName": "النجم"
+  },
+  {
+    "ayah": 21,
+    "contextAr": "تستنكر الآية ألا يسجد المكذبون إذا قرئ عليهم القرآن",
+    "contextEn": "The verse expresses wonder that when the Quran is recited to the deniers, they do not prostrate.",
+    "index": 13,
+    "schoolCount": "agreed",
+    "surah": 84,
+    "surahArabicName": "الانشقاق"
+  },
+  {
+    "ayah": 19,
+    "contextAr": "تأمر الآية بإعراض الناهي عن الصلاة وبالسجود لله والاقتراب منه",
+    "contextEn": "The verse commands to disregard the one who forbids prayer, and to prostrate to Allah and draw near to Him.",
+    "index": 14,
+    "schoolCount": "agreed",
+    "surah": 96,
+    "surahArabicName": "العلق"
+  },
+  {
+    "ayah": 77,
+    "contextAr": "تأمر الآية المؤمنين أن يركعوا ويسجدوا ويعبدوا ربهم",
+    "contextEn": "The verse commands the believers to bow and prostrate, and to worship their Lord.",
+    "index": 15,
+    "schoolCount": "hanbali",
+    "surah": 22,
+    "surahArabicName": "الحج"
+  }
+]

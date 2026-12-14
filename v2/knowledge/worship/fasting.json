@@ -1,1 +1,170 @@
-[{"count":8,"entries":[{"ayah":183,"index":1,"noteAr":"كتب الله الصيام على المؤمنين كما كتبه على الذين من قبلهم، لعلكم تتقون","noteEn":"Allah ordained fasting on the believers as He ordained it on those before them, so that you may be God-fearing.","surah":2,"surahArabicName":"البقرة","titleAr":"كتابة الصيام","titleEn":"The fasting ordinance"},{"ayah":185,"index":2,"noteAr":"شهر رمضان الذي أنزل فيه القرآن هدى للناس وبيّنات من الهدى والفرقان","noteEn":"The month of Ramadan, in which the Quran was sent down as guidance for mankind with clear proofs of the guidance and the criterion.","surah":2,"surahArabicName":"البقرة","titleAr":"شهر رمضان","titleEn":"The month of Ramadan"},{"ayah":185,"index":3,"noteAr":"فمن كان منكم مريضاً أو على سفر فعدة من أيام أخر، يريد الله بكم اليسر ولا يريد بكم العسر","noteEn":"Whoever is ill or travelling counts other days; Allah desires ease for you, not hardship.","surah":2,"surahArabicName":"البقرة","titleAr":"رخصة المريض والمسافر","titleEn":"The licence for the ill and the traveller"},{"ayah":184,"index":4,"noteAr":"وعلى الذين يطيقونه فدية طعام مسكين، فمن تطوع خيراً فهو خير له، وأن تصوموا خير لكم","noteEn":"Those who can afford it owe a redemption of feeding a needy person; volunteering good is better, and fasting is better for you.","surah":2,"surahArabicName":"البقرة","titleAr":"الفدية","titleEn":"The redemption"},{"ayah":187,"index":5,"noteAr":"أحل الله الأكل والشرب في ليلة الصيام حتى يتبين الخيط الأبيض من الخيط الأسود من الفجر","noteEn":"Eating and drinking are lawful through the fasting night until the white thread becomes distinct from the black thread at dawn.","surah":2,"surahArabicName":"البقرة","titleAr":"السحور","titleEn":"The pre-dawn meal"},{"ayah":187,"index":6,"noteAr":"ثم أتموا الصيام إلى الليل","noteEn":"Then complete the fast until the night.","surah":2,"surahArabicName":"البقرة","titleAr":"الصيام إلى الليل","titleEn":"Fasting until the night"},{"ayah":187,"index":7,"noteAr":"أحل الله الرفث إلى الأزواج في ليالي الصيام، هن لباس لكم وأنتم لباس لهن","noteEn":"Intimacy with spouses is lawful on the fasting nights; they are a garment for you and you for them.","surah":2,"surahArabicName":"البقرة","titleAr":"الرفث ليلة الصيام","titleEn":"Intimacy on the fasting night"},{"ayah":187,"index":8,"noteAr":"ولا تباشروهن وأنتم عاكفون في المساجد","noteEn":"Do not approach them while you are in seclusion in the mosques.","surah":2,"surahArabicName":"البقرة","titleAr":"الاعتكاف في المساجد","titleEn":"Seclusion in the mosques"}],"id":"obligation"},{"count":4,"entries":[{"ayah":1,"index":1,"noteAr":"إنا أنزلناه في ليلة القدر","noteEn":"We sent it down on the Night of Decree.","surah":97,"surahArabicName":"القدر","titleAr":"إنزال القرآن في ليلة القدر","titleEn":"The sending down in the Night of Decree"},{"ayah":2,"index":2,"noteAr":"وما أدراك ما ليلة القدر، تفخيماً لشأنها","noteEn":"And what will make you know what the Night of Decree is: magnifying its station.","surah":97,"surahArabicName":"القدر","titleAr":"تعظيم شأن الليلة","titleEn":"The magnitude of the night"},{"ayah":3,"index":3,"noteAr":"ليلة القدر خير من ألف شهر","noteEn":"The Night of Decree is better than a thousand months.","surah":97,"surahArabicName":"القدر","titleAr":"خير من ألف شهر","titleEn":"Better than a thousand months"},{"ayah":5,"index":4,"noteAr":"سلام هي حتى مطلع الفجر","noteEn":"It is peace until the rising of the dawn.","surah":97,"surahArabicName":"القدر","titleAr":"سلام حتى مطلع الفجر","titleEn":"Peace until the break of dawn"}],"id":"qadr"},{"count":3,"entries":[{"ayah":184,"index":1,"noteAr":"ثلاثة أيام من كل شهر ثبت صيامها بالسنة النبوية، ويدخل تحت قوله تعالى فمن تطوع خيراً فهو خير له","noteEn":"Three days each month, established by the Prophetic Sunnah, under the verse: whoever volunteers good, it is better for him.","surah":2,"surahArabicName":"البقرة","titleAr":"أيام البيض","titleEn":"The white days"},{"ayah":184,"index":2,"noteAr":"صيام هذين اليومين ثبت بالسنة النبوية: أما عرفة فيكفّر السنة الماضية والباقية، وأما عاشوراء فيكفّر السنة الماضية على المشهور","noteEn":"Fasting these two days is established by the Sunnah: Arafah expiates two years and Ashura the preceding year, as the scholars state.","surah":2,"surahArabicName":"البقرة","titleAr":"يوم عرفة ويوم عاشوراء","titleEn":"The Day of Arafah and the Day of Ashura"},{"ayah":184,"index":3,"noteAr":"هذه الصيامات ثبتت بالسنة النبوية، ولا يلزم فيها نص قرآني خاص، وهي من التطوع الذي رغّب فيه القرآن","noteEn":"These fasts are established by the Prophetic Sunnah with no specific Quranic text; they belong to the volunteering the Quran encourages.","surah":2,"surahArabicName":"البقرة","titleAr":"الاثنين والخميس وست من شوال","titleEn":"Mondays, Thursdays and the six of Shawwal"}],"id":"voluntary"}]
+[
+  {
+    "count": 8,
+    "entries": [
+      {
+        "ayah": 183,
+        "index": 1,
+        "noteAr": "كتب الله الصيام على المؤمنين كما كتبه على الذين من قبلهم، لعلكم تتقون",
+        "noteEn": "Allah ordained fasting on the believers as He ordained it on those before them, so that you may be God-fearing.",
+        "surah": 2,
+        "surahArabicName": "البقرة",
+        "titleAr": "كتابة الصيام",
+        "titleEn": "The fasting ordinance"
+      },
+      {
+        "ayah": 185,
+        "index": 2,
+        "noteAr": "شهر رمضان الذي أنزل فيه القرآن هدى للناس وبيّنات من الهدى والفرقان",
+        "noteEn": "The month of Ramadan, in which the Quran was sent down as guidance for mankind with clear proofs of the guidance and the criterion.",
+        "surah": 2,
+        "surahArabicName": "البقرة",
+        "titleAr": "شهر رمضان",
+        "titleEn": "The month of Ramadan"
+      },
+      {
+        "ayah": 185,
+        "index": 3,
+        "noteAr": "فمن كان منكم مريضاً أو على سفر فعدة من أيام أخر، يريد الله بكم اليسر ولا يريد بكم العسر",
+        "noteEn": "Whoever is ill or travelling counts other days; Allah desires ease for you, not hardship.",
+        "surah": 2,
+        "surahArabicName": "البقرة",
+        "titleAr": "رخصة المريض والمسافر",
+        "titleEn": "The licence for the ill and the traveller"
+      },
+      {
+        "ayah": 184,
+        "index": 4,
+        "noteAr": "وعلى الذين يطيقونه فدية طعام مسكين، فمن تطوع خيراً فهو خير له، وأن تصوموا خير لكم",
+        "noteEn": "Those who can afford it owe a redemption of feeding a needy person; volunteering good is better, and fasting is better for you.",
+        "surah": 2,
+        "surahArabicName": "البقرة",
+        "titleAr": "الفدية",
+        "titleEn": "The redemption"
+      },
+      {
+        "ayah": 187,
+        "index": 5,
+        "noteAr": "أحل الله الأكل والشرب في ليلة الصيام حتى يتبين الخيط الأبيض من الخيط الأسود من الفجر",
+        "noteEn": "Eating and drinking are lawful through the fasting night until the white thread becomes distinct from the black thread at dawn.",
+        "surah": 2,
+        "surahArabicName": "البقرة",
+        "titleAr": "السحور",
+        "titleEn": "The pre-dawn meal"
+      },
+      {
+        "ayah": 187,
+        "index": 6,
+        "noteAr": "ثم أتموا الصيام إلى الليل",
+        "noteEn": "Then complete the fast until the night.",
+        "surah": 2,
+        "surahArabicName": "البقرة",
+        "titleAr": "الصيام إلى الليل",
+        "titleEn": "Fasting until the night"
+      },
+      {
+        "ayah": 187,
+        "index": 7,
+        "noteAr": "أحل الله الرفث إلى الأزواج في ليالي الصيام، هن لباس لكم وأنتم لباس لهن",
+        "noteEn": "Intimacy with spouses is lawful on the fasting nights; they are a garment for you and you for them.",
+        "surah": 2,
+        "surahArabicName": "البقرة",
+        "titleAr": "الرفث ليلة الصيام",
+        "titleEn": "Intimacy on the fasting night"
+      },
+      {
+        "ayah": 187,
+        "index": 8,
+        "noteAr": "ولا تباشروهن وأنتم عاكفون في المساجد",
+        "noteEn": "Do not approach them while you are in seclusion in the mosques.",
+        "surah": 2,
+        "surahArabicName": "البقرة",
+        "titleAr": "الاعتكاف في المساجد",
+        "titleEn": "Seclusion in the mosques"
+      }
+    ],
+    "id": "obligation"
+  },
+  {
+    "count": 4,
+    "entries": [
+      {
+        "ayah": 1,
+        "index": 1,
+        "noteAr": "إنا أنزلناه في ليلة القدر",
+        "noteEn": "We sent it down on the Night of Decree.",
+        "surah": 97,
+        "surahArabicName": "القدر",
+        "titleAr": "إنزال القرآن في ليلة القدر",
+        "titleEn": "The sending down in the Night of Decree"
+      },
+      {
+        "ayah": 2,
+        "index": 2,
+        "noteAr": "وما أدراك ما ليلة القدر، تفخيماً لشأنها",
+        "noteEn": "And what will make you know what the Night of Decree is: magnifying its station.",
+        "surah": 97,
+        "surahArabicName": "القدر",
+        "titleAr": "تعظيم شأن الليلة",
+        "titleEn": "The magnitude of the night"
+      },
+      {
+        "ayah": 3,
+        "index": 3,
+        "noteAr": "ليلة القدر خير من ألف شهر",
+        "noteEn": "The Night of Decree is better than a thousand months.",
+        "surah": 97,
+        "surahArabicName": "القدر",
+        "titleAr": "خير من ألف شهر",
+        "titleEn": "Better than a thousand months"
+      },
+      {
+        "ayah": 5,
+        "index": 4,
+        "noteAr": "سلام هي حتى مطلع الفجر",
+        "noteEn": "It is peace until the rising of the dawn.",
+        "surah": 97,
+        "surahArabicName": "القدر",
+        "titleAr": "سلام حتى مطلع الفجر",
+        "titleEn": "Peace until the break of dawn"
+      }
+    ],
+    "id": "qadr"
+  },
+  {
+    "count": 3,
+    "entries": [
+      {
+        "ayah": 184,
+        "index": 1,
+        "noteAr": "ثلاثة أيام من كل شهر ثبت صيامها بالسنة النبوية، ويدخل تحت قوله تعالى فمن تطوع خيراً فهو خير له",
+        "noteEn": "Three days each month, established by the Prophetic Sunnah, under the verse: whoever volunteers good, it is better for him.",
+        "surah": 2,
+        "surahArabicName": "البقرة",
+        "titleAr": "أيام البيض",
+        "titleEn": "The white days"
+      },
+      {
+        "ayah": 184,
+        "index": 2,
+        "noteAr": "صيام هذين اليومين ثبت بالسنة النبوية: أما عرفة فيكفّر السنة الماضية والباقية، وأما عاشوراء فيكفّر السنة الماضية على المشهور",
+        "noteEn": "Fasting these two days is established by the Sunnah: Arafah expiates two years and Ashura the preceding year, as the scholars state.",
+        "surah": 2,
+        "surahArabicName": "البقرة",
+        "titleAr": "يوم عرفة ويوم عاشوراء",
+        "titleEn": "The Day of Arafah and the Day of Ashura"
+      },
+      {
+        "ayah": 184,
+        "index": 3,
+        "noteAr": "هذه الصيامات ثبتت بالسنة النبوية، ولا يلزم فيها نص قرآني خاص، وهي من التطوع الذي رغّب فيه القرآن",
+        "noteEn": "These fasts are established by the Prophetic Sunnah with no specific Quranic text; they belong to the volunteering the Quran encourages.",
+        "surah": 2,
+        "surahArabicName": "البقرة",
+        "titleAr": "الاثنين والخميس وست من شوال",
+        "titleEn": "Mondays, Thursdays and the six of Shawwal"
+      }
+    ],
+    "id": "voluntary"
+  }
+]
